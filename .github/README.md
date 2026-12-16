@@ -38,7 +38,7 @@
 
 <h2 align="center">Primeros pasos</h2>
 
-<p align="right">Requisitos: Git y SDK de .NET 10.</p>
+<p align="justify">Para abrir la aplicación de Windows Forms, usa Visual Studio con desarrollo de escritorio de .NET y el paquete de destino de .NET Framework 4.8.1. Para los ejercicios independientes, utiliza el SDK de .NET 10.</p>
 
 ```bash
 git clone https://github.com/iokort/Fundamentos-de-Programacion.git
@@ -49,9 +49,9 @@ cd Fundamentos-de-Programacion
 
 <h2 align="center">Validación automática</h2>
 
-<p align="justify">El <a href="https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml">workflow de GitHub Actions</a> utiliza .NET 10 y compila individualmente los archivos <code>.cs</code> registrados en Git al recibir cambios en <code>master</code> o pull requests hacia esa rama. También permite ejecución manual.</p>
+<p align="justify">El <a href="https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml">flujo de GitHub Actions</a> compila <code>Fundamentos.csproj</code> en Windows con MSBuild. Después comprueba con .NET 10 cada archivo C# independiente que no esté incluido en el proyecto.</p>
 
-<p align="justify">La compilación no verifica por sí sola que las respuestas sean correctas. La validación falla si no encuentra archivos C# o si alguno presenta errores de compilación. El resumen de GitHub Actions indica cuántos archivos se compilaron correctamente y cuántos fallaron.</p>
+<p align="justify">La validación se ejecuta al subir cambios a <code>master</code>, al abrir o actualizar un pull request hacia esa rama y de forma manual. El resumen distingue la compilación de Windows Forms de los ejercicios independientes. Para verificar las respuestas, prueba las entradas y salidas de cada ejercicio.</p>
 
 <h2 align="center">Autor</h2>
 
