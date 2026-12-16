@@ -2,51 +2,60 @@
   <a href="https://iokort.com"><img src="https://iokort.com/media/img/iokort" alt="ioKort" width="440"></a>
 </div>
 
-# Fundamentos de Programación
+<h1 align="center">Fundamentos de Programación</h1>
 
-[![Validación C#](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml/badge.svg)](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml)
-[![Lenguaje: C#](https://img.shields.io/badge/C%23-.NET%2010-512BD4)](https://dotnet.microsoft.com/)
-[![Ejercicios: 50](https://img.shields.io/badge/Ejercicios-50-009D81)](EJERCICIOS.md)
-[![Licencia ioKort](https://img.shields.io/badge/Licencia-ioKort-555555)](../LICENSE)
+<p align="center">
+  <a href="https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml"><img src="https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml/badge.svg" alt="Validación C#"></a>
+  <a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/C%23-.NET%2010-512BD4" alt="Lenguaje: C#"></a>
+  <a href="EJERCICIOS.md"><img src="https://img.shields.io/badge/Ejercicios-50-009D81" alt="Ejercicios: 50"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/Licencia-ioKort-555555" alt="Licencia ioKort"></a>
+</p>
 
-Repositorio de práctica de programación en C#, con 50 ejercicios de lógica, estructuras condicionales y ciclos, ordenados de menor a mayor dificultad.
+<p align="justify">Repositorio de práctica de programación en C#, con 50 ejercicios de lógica, estructuras condicionales y ciclos, ordenados de menor a mayor dificultad.</p>
 
-## Documentación
+<h2 align="center">Documentación</h2>
 
-| Archivo | Contenido |
-| --- | --- |
-| [Índice](INDICE.md) | Acceso directo a los 50 ejercicios. |
-| [Ejercicios](EJERCICIOS.md) | Enunciados completos y tablas, en una sola lista. |
-| [Reglas](RULES.md) | Convenciones para resolver y organizar los ejercicios. |
-| [Contribuciones](CONTRIBUTING.md) | Cómo participar y enviar cambios. |
-| [Código de conducta](CODE_OF_CONDUCT.md) | Normas de convivencia. |
-| [Seguridad](SECURITY.md) | Reporte responsable de vulnerabilidades. |
-| [Accesibilidad](ACCESSIBILITY.md) | Criterios de acceso y reporte de barreras. |
-| [Soporte](SUPPORT.md) | Ayuda técnica y canales de reporte. |
-| [Citación](../CITATION.cff) | Datos para citar el repositorio. |
-| [Responsable del código](CODEOWNERS) | Responsable de las revisiones. |
-| [Licencia](../LICENSE) | Condiciones de uso del material propio. |
+<div align="center">
+<table>
+  <thead>
+    <tr><th align="center">Archivo</th><th align="center">Contenido</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><a href="INDICE.md">Índice</a></td><td align="center">Acceso directo a los 50 ejercicios.</td></tr>
+    <tr><td align="center"><a href="EJERCICIOS.md">Ejercicios</a></td><td align="center">Enunciados completos y tablas, en una sola lista.</td></tr>
+    <tr><td align="center"><a href="RULES.md">Reglas</a></td><td align="center">Convenciones para resolver y organizar los ejercicios.</td></tr>
+    <tr><td align="center"><a href="CONTRIBUTING.md">Contribuciones</a></td><td align="center">Cómo participar y enviar cambios.</td></tr>
+    <tr><td align="center"><a href="CODE_OF_CONDUCT.md">Código de conducta</a></td><td align="center">Normas de convivencia.</td></tr>
+    <tr><td align="center"><a href="SECURITY.md">Seguridad</a></td><td align="center">Reporte responsable de vulnerabilidades.</td></tr>
+    <tr><td align="center"><a href="ACCESSIBILITY.md">Accesibilidad</a></td><td align="center">Criterios de acceso y reporte de barreras.</td></tr>
+    <tr><td align="center"><a href="SUPPORT.md">Soporte</a></td><td align="center">Ayuda técnica y canales de reporte.</td></tr>
+    <tr><td align="center"><a href="../CITATION.cff">Citación</a></td><td align="center">Datos para citar el repositorio.</td></tr>
+    <tr><td align="center"><a href="CODEOWNERS">Responsable del código</a></td><td align="center">Responsable de las revisiones.</td></tr>
+    <tr><td align="center"><a href="../LICENSE">Licencia</a></td><td align="center">Condiciones de uso del material propio.</td></tr>
+  </tbody>
+</table>
+</div>
 
-## Primeros pasos
+<h2 align="center">Primeros pasos</h2>
 
-Requisitos: Git y SDK de .NET 10.
+<p align="right">Requisitos: Git y SDK de .NET 10.</p>
 
 ```bash
 git clone https://github.com/iokort/Fundamentos-de-Programacion.git
 cd Fundamentos-de-Programacion
 ```
 
-Consulta el [índice](INDICE.md), elige un ejercicio y desarrolla su solución en un archivo C# independiente. Cuando exista un archivo de aplicación C# compatible con el SDK, puede ejecutarse con `dotnet run --file ruta/al/archivo.cs` y compilarse con `dotnet build ruta/al/archivo.cs`.
+<p align="justify">Consulta el <a href="INDICE.md">índice</a>, elige un ejercicio y desarrolla su solución en un archivo C# independiente. Cuando exista un archivo de aplicación C# compatible con el SDK, puede ejecutarse con <code>dotnet run --file ruta/al/archivo.cs</code> y compilarse con <code>dotnet build ruta/al/archivo.cs</code>.</p>
 
-## Validación automática
+<h2 align="center">Validación automática</h2>
 
-El [workflow de GitHub Actions](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml) utiliza .NET 10 y compila individualmente los archivos `.cs` registrados en Git al recibir cambios en `master` o pull requests hacia esa rama. También permite ejecución manual.
+<p align="justify">El <a href="https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml">workflow de GitHub Actions</a> utiliza .NET 10 y compila individualmente los archivos <code>.cs</code> registrados en Git al recibir cambios en <code>master</code> o pull requests hacia esa rama. También permite ejecución manual.</p>
 
-La compilación no verifica por sí sola que las respuestas sean correctas. La validación falla si no encuentra archivos C# o si alguno presenta errores de compilación. El resumen de GitHub Actions indica cuántos archivos se compilaron correctamente y cuántos fallaron.
+<p align="justify">La compilación no verifica por sí sola que las respuestas sean correctas. La validación falla si no encuentra archivos C# o si alguno presenta errores de compilación. El resumen de GitHub Actions indica cuántos archivos se compilaron correctamente y cuántos fallaron.</p>
 
-## Autor
+<h2 align="center">Autor</h2>
 
-Kurt Cobain Vázquez Sánchez · [ioKort](https://iokort.com)
+<p align="center">Kurt Cobain Vázquez Sánchez · <a href="https://iokort.com">ioKort</a></p>
 
 
 ---
