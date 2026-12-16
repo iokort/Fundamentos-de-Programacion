@@ -1,3 +1,7 @@
+<div align="center">
+  <a href="https://iokort.com"><img src="https://iokort.com/media/img/iokort" alt="ioKort" width="440"></a>
+</div>
+
 # Fundamentos de Programación
 
 [![Validación C#](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml/badge.svg)](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml)

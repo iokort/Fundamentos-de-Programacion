@@ -1,3 +1,5 @@
+<a href="https://iokort.com"><img src="https://iokort.com/media/img/iokort-o-rgb-simetrica" alt="ioKort" width="48" align="right"></a>
+
 # Índice de ejercicios
 
 [Inicio](README.md) · [Listado completo](EJERCICIOS.md) · [Reglas](RULES.md)

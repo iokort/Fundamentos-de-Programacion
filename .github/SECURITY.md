@@ -1,3 +1,5 @@
+<a href="https://iokort.com"><img src="https://iokort.com/media/img/iokort-o-rgb-simetrica" alt="ioKort" width="48" align="right"></a>
+
 # Seguridad
 
 No publiques credenciales, tokens, información privada ni detalles explotables de una vulnerabilidad en Issues o pull requests públicos.

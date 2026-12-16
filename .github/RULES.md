@@ -1,3 +1,5 @@
+<a href="https://iokort.com"><img src="https://iokort.com/media/img/iokort-o-rgb-simetrica" alt="ioKort" width="48" align="right"></a>
+
 # Reglas del repositorio
 
 [Inicio](README.md) · [Contribuciones](CONTRIBUTING.md)
