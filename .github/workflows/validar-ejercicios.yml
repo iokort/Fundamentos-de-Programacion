@@ -1,0 +1,58 @@
+
+name: Validación de ejercicios C#
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    name: Compilar ejercicios
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v6
+
+      - name: Configurar .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Validar ejercicios
+        shell: bash
+        run: |
+          total=0
+          correctos=0
+          errores=0
+
+          while IFS= read -r -d '' archivo; do
+            total=$((total + 1))
+
+            if dotnet build "$archivo" --nologo; then
+              correctos=$((correctos + 1))
+              echo "Correcto: $archivo"
+            else
+              errores=$((errores + 1))
+              echo "::error file=$archivo::Error de compilación"
+            fi
+
+          done < <(git ls-files -z -- '*.cs')
+
+          echo "## Resultados de compilación" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Resultado | Cantidad |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---:|" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Total | $total |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Correctos | $correctos |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Errores | $errores |" >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "$errores" -gt 0 ]; then
+            exit 1
+          fi
