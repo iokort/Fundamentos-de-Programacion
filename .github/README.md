@@ -21,6 +21,10 @@ Repositorio de práctica de programación en C#, con 50 ejercicios de lógica, e
 | [Contribuciones](CONTRIBUTING.md) | Cómo participar y enviar cambios. |
 | [Código de conducta](CODE_OF_CONDUCT.md) | Normas de convivencia. |
 | [Seguridad](SECURITY.md) | Reporte responsable de vulnerabilidades. |
+| [Accesibilidad](ACCESSIBILITY.md) | Criterios de acceso y reporte de barreras. |
+| [Soporte](SUPPORT.md) | Ayuda técnica y canales de reporte. |
+| [Citación](../CITATION.cff) | Datos para citar el repositorio. |
+| [Responsable del código](CODEOWNERS) | Responsable de las revisiones. |
 | [Licencia](../LICENSE) | Condiciones de uso del material propio. |
 
 ## Primeros pasos

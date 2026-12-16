@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si utilizas este repositorio, cita el código y la documentación originales de ioKort."
+title: "Fundamentos de Programación"
+type: software
+authors:
+  - family-names: "Vázquez Sánchez"
+    given-names: "Kurt Cobain"
+    affiliation: "ioKort"
+repository-code: "https://github.com/iokort/Fundamentos-de-Programacion"
+url: "https://iokort.com"
+abstract: "Repositorio educativo de ejercicios de fundamentos de programación en C#."
+keywords:
+  - "C#"
+  - ".NET"
+  - "programación"
+  - "educación"
