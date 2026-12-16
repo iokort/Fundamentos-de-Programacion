@@ -2,7 +2,7 @@
 
 # Fundamentos de Programación
 
-**C# Syntax*
+*C# Syntax*
 
 Ingeniería en Tecnologías de la Información e Innovación Digital / Desarrollo de Software Multiplataforma
 
