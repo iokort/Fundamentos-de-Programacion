@@ -34,7 +34,7 @@ Consulta el [índice](INDICE.md), elige un ejercicio y desarrolla su solución e
 
 El [workflow de GitHub Actions](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml) utiliza .NET 10 y compila individualmente los archivos `.cs` registrados en Git al recibir cambios en `master` o pull requests hacia esa rama. También permite ejecución manual.
 
-La compilación no verifica por sí sola que las respuestas sean correctas. Si todavía no hay archivos C#, el workflow puede finalizar correctamente con cero ejercicios compilados.
+La compilación no verifica por sí sola que las respuestas sean correctas. La validación falla si no encuentra archivos C# o si alguno presenta errores de compilación. El resumen de GitHub Actions indica cuántos archivos se compilaron correctamente y cuántos fallaron.
 
 ## Autor
 

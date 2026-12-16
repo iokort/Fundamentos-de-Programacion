@@ -53,6 +53,13 @@ jobs:
           echo "| Correctos | $correctos |" >> "$GITHUB_STEP_SUMMARY"
           echo "| Errores | $errores |" >> "$GITHUB_STEP_SUMMARY"
 
+          if [ "$total" -eq 0 ]; then
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            echo "No hay archivos C# registrados en el repositorio." >> "$GITHUB_STEP_SUMMARY"
+            echo "::error::No hay ejercicios C# para validar."
+            exit 1
+          fi
+
           if [ "$errores" -gt 0 ]; then
             exit 1
           fi
