@@ -2,9 +2,8 @@
 
 # Fundamentos de Programación
 
-**Banco de ejercicios · Estructuras de control**
+**C# Syntax*
 
-Universidad Tecnológica de San Juan del Río  
 Ingeniería en Tecnologías de la Información e Innovación Digital / Desarrollo de Software Multiplataforma
 
 `50 ejercicios` · `30 condicionales` · `20 cíclicos`
