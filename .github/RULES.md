@@ -10,7 +10,7 @@
 6. Compilar cada solución con el SDK de .NET 10 antes de enviarla.
 7. No incluir binarios, archivos temporales, credenciales ni datos personales.
 8. No modificar soluciones ajenas, la numeración o la configuración de validación sin justificar el cambio.
-9. Respetar la autoría y las condiciones de la [licencia](LICENSE).
+9. Respetar la autoría y las condiciones de la [licencia](../LICENSE).
 
 
 ---

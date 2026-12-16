@@ -3,7 +3,7 @@
 [![Validación C#](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml/badge.svg)](https://github.com/iokort/Fundamentos-de-Programacion/actions/workflows/validar-ejercicios.yml)
 [![Lenguaje: C#](https://img.shields.io/badge/C%23-.NET%2010-512BD4)](https://dotnet.microsoft.com/)
 [![Ejercicios: 50](https://img.shields.io/badge/Ejercicios-50-009D81)](EJERCICIOS.md)
-[![Licencia ioKort](https://img.shields.io/badge/Licencia-ioKort-555555)](LICENSE)
+[![Licencia ioKort](https://img.shields.io/badge/Licencia-ioKort-555555)](../LICENSE)
 
 Repositorio de práctica de programación en C#, con 50 ejercicios de lógica, estructuras condicionales y ciclos, ordenados de menor a mayor dificultad.
 
@@ -17,7 +17,7 @@ Repositorio de práctica de programación en C#, con 50 ejercicios de lógica, e
 | [Contribuciones](CONTRIBUTING.md) | Cómo participar y enviar cambios. |
 | [Código de conducta](CODE_OF_CONDUCT.md) | Normas de convivencia. |
 | [Seguridad](SECURITY.md) | Reporte responsable de vulnerabilidades. |
-| [Licencia](LICENSE) | Condiciones de uso del material propio. |
+| [Licencia](../LICENSE) | Condiciones de uso del material propio. |
 
 ## Primeros pasos
 
